@@ -1,0 +1,5 @@
+# Datasets
+data/*.csv
+
+# Models
+models/*.pkl    
